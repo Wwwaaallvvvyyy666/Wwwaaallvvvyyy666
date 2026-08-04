@@ -29,7 +29,7 @@
 
 <br/>
 
-<h2 align="center">⚡ Stats ⚡</h2>
+<h2 align="center"> Stats </h2>
 <br>
 <div align=center>
   <img width=390 src="https://streak-stats.demolab.com/?user=Wwwaaallvvvyyy666&theme=react&border_radius=10" alt="streak stats"/>
@@ -42,11 +42,11 @@
 
 <hr/>
 
-<h2 align="center">🚀 Projects & Achievements 🚀</h2>
+<h2 align="center"> Projects & Achievements </h2>
 <br/>
 <div align="center">
   
-- 🔒 **Cybersecurity Enthusiast**
-- 📚 **Continuous Learner**
+- ***Cybersecurity Enthusiast***
+- *Continuous Learner*
 
 </div>
